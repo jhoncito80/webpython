@@ -1,0 +1,100 @@
+.fusion-logo{
+    background-color: rgb(0, 38, 71);
+    height: 100px;
+    padding: 20px; 
+   
+}
+h1{
+    color: #93a5ef;
+    font-size: 24px;
+    text-align: center;
+}
+.espaciomenu{
+    height: 5px;
+}
+.espaciofooter{
+    height: 50px;
+}
+table {
+  font-family: Arial, Helvetica, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+td, th {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+tr:nth-child(even){background-color: #f2f2f2;}
+tr:hover {background-color: #ddd;}
+th {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  text-align: center;
+  background-color: #04AA6D;
+  color: white;
+}
+h1 {
+  color: blue;
+  font-size: 24px;
+  text-align: center;
+}
+p {
+  color: gray;
+  font-size: 16px;
+  line-height: 1.5;
+}   
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+a {
+  color: green;
+  text-decoration: none;
+}
+.fusion-logo {
+  background-color: rgb(0, 38, 71);
+  height: 110px;
+  padding: 20px;
+}
+.fusion-standard-logo {
+  width: 250px;
+  height: 70px;
+}
+.espaciomenu {
+    height: 5px;
+}
+.espaciofooter {
+    height: 80px;
+}
+.espaciobotones {
+    height: 30px;
+}
+
+/* New styles for home page */
+.hero {
+  background: linear-gradient(135deg, #0b3d91 0%, #2b7be9 100%);
+  padding: 40px 20px;
+}
+.hero-title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.hero-sub {
+  font-size: 18px;
+  opacity: 0.95;
+  margin-bottom: 16px;
+}
+.hero-cta .btn {
+  min-width: 160px;
+}
+.content h2 {
+  margin-top: 0;
+}
+.card .btn {
+  text-transform: none;
+}
+@media (max-width: 576px) {
+  .hero-title { font-size: 26px; }
+}

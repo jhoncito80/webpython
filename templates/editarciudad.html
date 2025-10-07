@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block title %} Ciudad - Editar {% endblock %}
+
+{% block content %}
+<br>
+<h2> Editar la Ciudad </h2>
+<br>
+<form action="/editarciudad/{{ ciudad[0] }}" method="post">
+
+  <label for="idciudad">Código de la Ciudad: </label><br>
+  <input type="number" id="idciudad" name="idciudad" value="{{ ciudad[0] }}"><br><br>
+
+  <label for="descrip">Descripción:</label><br>
+  <input type="text" id="descrip" name="descrip" value="{{ ciudad[1] }}"><br><br>
+
+  <input type="submit" value="Actualizar ciudad">
+</form>
+<br>
+<div class="espaciofooter"></div>
+{% endblock %}

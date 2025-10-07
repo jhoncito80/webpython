@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+
+{% block title%} Ciudad {% endblock%} 
+
+{% block content %}
+<br>
+<h2>Nuestras Ciudades</h2>
+<form action="/ciudad" method="post">
+
+  <label for="idciudad">Codigo de la Ciudad: </label><br>
+  <input type="number" id="idciudad" name="idciudad"><br><br>
+
+  <label for="descrip">Descripcion Ciudad:</label><br>
+  <input type="text" id="descrip" name="descrip"><br><br>
+
+  <input type="submit" value="Agregar Ciudad">
+</form> 
+<br
+
+<div class="espaciofooter"> </div>
+<form action="/listaciudad" method="get">
+    <input type="submit" value="Ver Lista de Ciudades">
+</form>
+
+{% endblock%} 

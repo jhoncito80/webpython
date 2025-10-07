@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+
+{% block title %} Lista de Ciudades {% endblock %}
+
+{% block content %}
+<br>
+<h2> Lista de Ciudades </h2>
+<br>
+<a href="{{ url_for('ciudad') }}" class="btn btn-warning btn-sm">Crear Ciudad</a>
+<br>
+<table border="1" cellpadding="5" cellspacing="0">
+    <thead>
+        <tr>
+            <th>Ciudad</th>
+            <th>Descripción</th>
+            <th colspan="2">Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for c in ciudad %}
+        <tr>
+            <td>{{ c[0] }}</td>
+            <td>{{ c[1] }}</td>
+            <td>
+                <a href="{{ url_for('editar_ciudad', id_ciudad=c[0]) }}" class="btn btn-success btn-sm">Editar</a>
+            </td>
+            <td>
+                <a href="{{ url_for('eliminar_ciudad', id_ciudad=c[0]) }}" class="btn btn-danger btn-sm delete-btn" onclick="return confirm('¿Deseas eliminar esta ciudad?')">Eliminar</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+<div>
+    <a href="/">Regresar al Inicio</a>
+</div>
+{% endblock %}

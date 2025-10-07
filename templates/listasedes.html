@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+
+{% block title %} Lista de Sedes {% endblock %}
+
+{% block content %}
+<br>
+<h2> Lista de Sedes </h2>
+
+<br>
+    <a href="{{ url_for('sedes') }}" class="btn btn-warning btn-sm">Crear Sede</a>
+
+<table border="1" cellpadding="5" cellspacing="0">
+    <thead>
+        <tr>
+            <th>Código de la Sede</th>
+            <th>Descripción de la Sede</th>
+            <th>Dirección de la Sede</th>
+            <th>Ciudad</th>
+            <th colspan="2">Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for sede in sedes %}
+        <tr>
+            <td>{{ sede[0] }}</td>
+            <td>{{ sede[1] }}</td>
+            <td>{{ sede[2] }}</td>
+            <td>{{ sede[3] }}</td>
+            <td>
+                <a href="{{ url_for('eliminar', codsede=sede[0]) }}" class="btn btn-danger btn-sm" onclick="return confirm('¿Deseas eliminar esta sede?')">Eliminar</a>
+            </td>
+            <td>
+                <a href="{{ url_for('editarsede', codsede=sede[0]) }}" class="btn btn-success btn-sm">Editar</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+<div>
+    <a href="/Eliminar"> Regresar al Inicio</a>
+</div>
+{% endblock %}

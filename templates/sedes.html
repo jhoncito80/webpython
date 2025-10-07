@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+
+{% block title%} Sedes {% endblock%} 
+
+{% block content %}
+<br>
+<h2> Nuestras sedes</h2>
+<form action="/sedeok" method="post">
+
+  <label for="codsede">Codigo de la Sede: </label><br>
+  <input type="number" id="codsede" name="codsede"><br><br>
+
+  <label for="desede">Descripcion Sede:</label><br>
+  <input type="text" id="desede" name="desede"><br><br>
+
+   <label for="dirsede">Direccion Sede:</label><br>
+  <input type="text" id="dirsede" name="dirsede"><br><br>
+ 
+  <label for="idcuidad">Ciudad (ID):</label><br>
+  <select id="idcuidad" name="idcuidad" class="form-select form-select-sm">
+    <option value="">-- Seleccione una ciudad --</option>
+    {% for c in ciudades %}
+    <option value="{{ c[0] }}">{{ c[0] }} - {{ c[1] }}</option>
+    {% endfor %}
+  </select>
+  <br><br>
+  
+  <input type="submit" value="Agregar Sede">
+</form> 
+<br
+<div class="espaciofooter"> </div>
+
+<form action="/listaciudad" method="get">
+  <input type="submit" value="Mostrar lista de ciudades" class="btn btn-info btn-sm">
+</form>
+{% endblock%} 
